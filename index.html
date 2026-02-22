@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de IMC</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="calculadoraimc.js"></script>
+</head>
+
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <h1>Calculadora de IMC</h1>
+        <p>Calcule seu Índice de Massa Corpórea</p>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+        <h2>Índice de Massa Corpórea (IMC)</h2>
+        <p>O Índice de Massa Corpórea, ou IMC, é uma parâmetro reconhecido pela Organização Mundial da Saúde para analisar se uma pessoa está dentro do intervalo de peso ideal para a sua altura. Para fazer o cálculo do IMC é necessário saber seu peso e altura. O valor de IMC considerado normal deve estar entre 18,5 e 24,9.</p>
+        <p>Calcule seu IMC aqui:</p>
+
+        <div class="row">
+
+            <div class="column">
+                <label for="peso">Peso (kg):</label>
+                <input type="number" id="peso">
+
+                <label for="altura">Altura (m):</label>
+                <input type="number" id="altura">
+
+                <button onclick="calcularIMC()">Calcular</button>
+            </div>
+
+            <div class="column">
+                <h3>Seu resultado:</h3>
+                <p class="resultado" id="resultado"></p>
+                <p class="classificacao" id="classificacao"></p>
+            </div>
+
+        </div>
+        
+    </main>
+    
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2026 Calculadora de IMC - Todos os direitos reservados.</p>
+    </footer>
+    
+</body>
+</html>
